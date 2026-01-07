@@ -1,12 +1,11 @@
 Source: raspi-firmware
 Rules-Requires-Root: no
 Section: non-free-firmware/misc
-Priority: optional
 Maintainer: Serge Schneider <serge@raspberrypi.com>
 Build-Depends: debhelper-compat (= 13),
  dh-sequence-movetousr,
  device-tree-compiler,
-Standards-Version: 4.6.2
+Standards-Version: 4.7.3
 Homepage: https://github.com/raspberrypi/firmware
 Vcs-Git: https://github.com/RPi-Distro/firmware.git
 Vcs-Browser: https://github.com/RPi-Distro/firmware

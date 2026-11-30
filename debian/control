@@ -4,7 +4,6 @@ Section: non-free-firmware/misc
 Maintainer: Serge Schneider <serge@raspberrypi.com>
 Build-Depends: debhelper-compat (= 13),
  dh-sequence-movetousr,
- device-tree-compiler,
 Standards-Version: 4.7.3
 Homepage: https://github.com/raspberrypi/firmware
 Vcs-Git: https://github.com/RPi-Distro/firmware.git
